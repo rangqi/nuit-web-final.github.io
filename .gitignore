@@ -1,0 +1,10 @@
+# 忽略 Word 文档
+*.doc
+*.docx
+*.md
+# 忽略 tools 文件夹
+tools/
+
+# 忽略系统文件（可选但推荐）
+.DS_Store
+Thumbs.db

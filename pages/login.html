@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>登录 / 注册 - WF-Store</title>
+    <link rel="stylesheet" href="../assets/css/style.css" />
+  </head>
+  <body data-page="login" data-base="../">
+    <!-- 顶部导航 -->
+    <header class="site-header">
+      <div class="container header-row">
+        <a class="logo" href="../index.html">WF-Store</a>
+        <nav class="nav">
+          <a class="nav-link" href="../index.html">返回首页</a>
+          <span class="nav-sep">|</span>
+          <span id="userArea" class="user-area"></span>
+        </nav>
+      </div>
+    </header>
+
+    <!-- 登录/注册主体 -->
+    <main class="container">
+      <section class="auth">
+        <div class="auth-card">
+          <h1 class="auth-title">登录 / 注册</h1>
+          <p class="muted auth-subtitle">学号：<span class="js-student-id"></span>　姓名：<span class="js-student-name"></span></p>
+
+          <!-- 选项卡：登录 / 注册 -->
+          <div class="tabs" role="tablist" aria-label="登录注册切换">
+            <button class="tab is-active" type="button" id="tabLogin" role="tab" aria-selected="true">登录</button>
+            <button class="tab" type="button" id="tabRegister" role="tab" aria-selected="false">注册</button>
+          </div>
+
+          <!-- 登录表单 -->
+          <form id="loginForm" class="form">
+            <label class="label">
+              用户名
+              <input class="input" name="username" placeholder="例如：tom" autocomplete="username" />
+              <div class="error" data-error-for="login-username"></div>
+            </label>
+            <label class="label">
+              密码
+              <input class="input" name="password" type="password" placeholder="至少6位" autocomplete="current-password" />
+              <div class="error" data-error-for="login-password"></div>
+            </label>
+            <button class="btn btn-primary btn-block" type="submit">登录</button>
+            <!-- <div class="muted tiny">提示：演示用，不做真实加密；账号信息保存在 localStorage。</div> -->
+          </form>
+
+          <!-- 注册表单 -->
+          <form id="registerForm" class="form is-hidden">
+            <label class="label">
+              用户名
+              <input class="input" name="username" placeholder="3~16位，字母/数字/下划线" autocomplete="username" />
+              <div class="error" data-error-for="reg-username"></div>
+            </label>
+            <label class="label">
+              密码
+              <input class="input" name="password" type="password" placeholder="至少6位" autocomplete="new-password" />
+              <div class="error" data-error-for="reg-password"></div>
+            </label>
+            <label class="label">
+              确认密码
+              <input class="input" name="confirm" type="password" placeholder="再次输入密码" autocomplete="new-password" />
+              <div class="error" data-error-for="reg-confirm"></div>
+            </label>
+            <button class="btn btn-primary btn-block" type="submit">注册</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <!-- 页脚提示 -->
+    <footer class="site-footer">
+      <div class="container footer-row">
+        <!-- <div class="muted">页面必须出现自己的学号和姓名（可在 config.js 修改）。</div> -->
+      </div>
+    </footer>
+
+    <!-- 轻提示 -->
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <!-- 配置与主脚本 -->
+    <script src="../assets/js/config.js"></script>
+    <script src="../assets/js/app.js" defer></script>
+  </body>
+</html>

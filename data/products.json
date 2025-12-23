@@ -1,0 +1,66 @@
+[
+  {
+    "id": "p1",
+    "name": "iPhone 17 Pro 256GB 银色",
+    "category": "手机数码",
+    "price": 8999,
+    "desc": "6.7英寸高刷屏，日常拍照/学习足够用。",
+    "image": "assets/img/products/iphone17pro.jpg"
+  },
+  {
+    "id": "p2",
+    "name": "OPPO Enco Air4",
+    "category": "手机数码",
+    "price": 199,
+    "desc": "通勤好伙伴，低延迟，支持降噪。",
+    "image": "assets/img/products/蓝牙耳机.jpg"
+  },
+  {
+    "id": "p3",
+    "name": "ROG魔霸新锐 2025 16英寸",
+    "category": "电脑办公",
+    "price": 10999,
+    "desc": "高性能游戏本",
+    "image": "assets/img/products/rog.jpg"
+  },
+  {
+    "id": "p4",
+    "name": "CHERRY樱桃 MX8.3",
+    "category": "电脑办公",
+    "price": 1599,
+    "desc": "敲代码手感更爽。",
+    "image": "assets/img/products/cherry.png"
+  },
+  {
+    "id": "p5",
+    "name": "优衣库男装连帽拉链运动开衫",
+    "category": "服饰鞋包",
+    "price": 249,
+    "desc": "基础百搭款，多色可选。",
+    "image": "assets/img/products/UNIQLO.jpg"
+  },
+  {
+    "id": "p6",
+    "name": "耐克（NIKE）男子运动休闲鞋",
+    "category": "服饰鞋包",
+    "price": 399,
+    "desc": "日常走路不累，透气舒适。",
+    "image": "assets/img/products/nike.jpg"
+  },
+  {
+    "id": "p7",
+    "name": "坚果礼盒",
+    "category": "零食饮料",
+    "price": 119,
+    "desc": "学习追剧来一份，快乐加倍。",
+    "image": "assets/img/products/坚果礼盒.jpg"
+  },
+  {
+    "id": "p8",
+    "name": "可口可乐碳酸饮料330ml*24罐",
+    "category": "零食饮料",
+    "price": 49,
+    "desc": "冰镇更好喝。",
+    "image": "assets/img/products/可乐.jpg"
+  }
+]

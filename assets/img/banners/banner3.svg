@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="240" viewBox="0 0 1200 240">
+  <defs>
+    <linearGradient id="g3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#22c55e"/>
+      <stop offset="1" stop-color="#4f8cff"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="240" fill="url(#g3)"/>
+  <rect x="60" y="50" width="520" height="140" rx="18" fill="rgba(11,18,32,0.12)"/>
+  <path d="M820 70 L1120 70" stroke="rgba(255,255,255,0.35)" stroke-width="8" stroke-linecap="round"/>
+  <path d="M820 110 L1100 110" stroke="rgba(255,255,255,0.25)" stroke-width="8" stroke-linecap="round"/>
+  <path d="M820 150 L1060 150" stroke="rgba(255,255,255,0.20)" stroke-width="8" stroke-linecap="round"/>
+  <text x="90" y="110" fill="#0b1220" font-size="40" font-family="Arial" font-weight="800">登录注册校验</text>
+  <text x="90" y="155" fill="#0b1220" font-size="22" font-family="Arial">localStorage 记住用户</text>
+</svg>

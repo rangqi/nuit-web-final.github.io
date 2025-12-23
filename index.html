@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>期末大作业：综合电商页面</title>
+    <link rel="stylesheet" href="assets/css/style.css" />
+  </head>
+  <body data-page="home" data-base="./">
+    <!-- 顶部导航与搜索 -->
+    <header class="site-header">
+      <div class="container header-row">
+        <a class="logo" href="./index.html">WF-Store</a>
+
+        <form class="search" id="searchForm">
+          <input id="searchInput" class="input" type="search" placeholder="搜索商品（支持名称/分类）" autocomplete="off" />
+          <button class="btn btn-primary" type="submit">搜索</button>
+        </form>
+
+        <nav class="nav">
+          <a class="nav-link" href="./index.html">首页</a>
+          <span class="nav-sep">|</span>
+          <span id="userArea" class="user-area"></span>
+        </nav>
+      </div>
+    </header>
+
+    <!-- 主体内容 -->
+    <main class="container">
+      <section class="hero">
+        <!-- 轮播图区域 -->
+        <div class="carousel" id="carousel">
+          <button class="carousel-btn prev" type="button" aria-label="上一张" id="prevBtn">&lsaquo;</button>
+          <div class="carousel-track" id="carouselTrack">
+            <!-- 轮播图默认使用静态图片（assets/img/banners/） -->
+            <img class="carousel-img" src="assets/img/banners/banner1.jpg" alt="轮播图1（静态降级）" />
+            <img class="carousel-img" src="assets/img/banners/banner2.jpg" alt="轮播图2（静态降级）" />
+            <img class="carousel-img" src="assets/img/banners/banner3.jpg" alt="轮播图3（静态降级）" />
+          </div>
+          <button class="carousel-btn next" type="button" aria-label="下一张" id="nextBtn">&rsaquo;</button>
+          <div class="carousel-dots" id="carouselDots" aria-label="轮播图指示器"></div>
+        </div>
+      </section>
+
+      <!-- 分类筛选 -->
+      <section class="section">
+        <div class="section-title-row">
+          <h2 class="section-title">分类</h2>
+          <button class="btn btn-ghost" id="clearFilterBtn" type="button">清除筛选</button>
+        </div>
+        <div class="chips" id="categoryChips"></div>
+      </section>
+
+      <!-- 商品列表 -->
+      <section class="section">
+        <div class="section-title-row">
+          <h2 class="section-title">商品列表</h2>
+          <div class="muted" id="resultHint"></div>
+        </div>
+        <div class="grid" id="productGrid"></div>
+      </section>
+    </main>
+
+    <!-- 页脚信息 -->
+    <footer class="site-footer">
+      <div class="container footer-row">
+        <div>
+          <!-- <div class="muted">期末答辩演示项目（HTML + CSS + JS + JSON + Ajax）</div> -->
+          <div class="muted">学号：<span class="js-student-id"></span>　姓名：<span class="js-student-name"></span></div>
+        </div>
+        <div class="muted">© WF-Store Demo</div>
+      </div>
+    </footer>
+
+    <!-- 轻提示 -->
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <!-- 配置与主脚本 -->
+    <script src="assets/js/config.js"></script>
+    <script src="assets/js/app.js" defer></script>
+  </body>
+</html>
